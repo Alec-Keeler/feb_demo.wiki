@@ -24,10 +24,17 @@ Acceptance Criteria:
   * so that I can make changes to my posts as desired
 
 Acceptance Criteria:
+  * There must be new values in order to submit edit request
+  * There must be a button that allows only the owner of a post to edit it
+  * If there are submission errors, display those errors to user
+  * A button should reveal an edit form with clear labels
+  * A user should be able to cancel their edit
 
 ### Delete
 * As a logged in user, I can delete my own posts
   * so that I can remove my own content if I decide I'd like to
 
 Acceptance Criteria:
-
+  * Should only be able to delete the post if the logged in user owns the post
+  * Moderators should be able to delete any post
+  * Display a confirmation before deleting post with a cancel button
